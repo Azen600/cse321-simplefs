@@ -1,0 +1,6 @@
+.DS_Store
+*.img
+*.dat
+*.o
+/simplefs_builder
+/simplefs_adder
